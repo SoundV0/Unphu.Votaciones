@@ -1,0 +1,16 @@
+﻿@{
+    ViewData["Title"] = "Sesión actual";
+}
+
+<h2>Sesión actual</h2>
+
+<ul class="list-group">
+    <li class="list-group-item"><strong>Matrícula:</strong> @ViewBag.Matricula</li>
+    <li class="list-group-item"><strong>Nombre:</strong> @ViewBag.Nombre</li>
+    <li class="list-group-item"><strong>Carrera:</strong> @ViewBag.CareerName</li>
+    <li class="list-group-item"><strong>Facultad:</strong> @ViewBag.FacultyName</li>
+</ul>
+
+<form asp-action="Logout" method="post" class="mt-3">
+    <button type="submit" class="btn btn-outline-danger">Cerrar sesión</button>
+</form>
